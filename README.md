@@ -4,12 +4,12 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3/0xbonson/mf-the-alarm-clock-s/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3)
 [![reward](https://make.fun/badge/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3/0xbonson/mf-the-alarm-clock-s/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3)
 
-text entry for the make.fun bounty u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3.
+Text entry for the make.fun bounty u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3.
 
 ## Run it
 
 ```sh
-python3 main.py
+mkdir -p /tmp/mfout && MAKEFUN_OUTPUT_DIR=/tmp/mfout node main.ts && cat /tmp/mfout/entry.txt
 ```
 
 ---
